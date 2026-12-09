@@ -1,6 +1,6 @@
 cask "moor" do
-  version "1.0.1"
-  sha256 "356ffdb53efe330cecfece0267c0d047015fe38bb462d21198633c00af6e762e"
+  version "1.0.2"
+  sha256 "dcda34b9cbb8a74c82dbc9320a8f34d5c99e5622a23c1bf33f39f33d8ff045b9"
 
   url "https://github.com/seapancakes1/sftp-finder/releases/download/v#{version}/Moor.dmg",
       verified: "github.com/seapancakes1/sftp-finder/"
