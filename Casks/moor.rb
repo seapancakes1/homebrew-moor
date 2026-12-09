@@ -1,8 +1,8 @@
 cask "moor" do
   version "1.0.0"
-  sha256 "51d42e1b712cb194f4817697052d0b2e6a70f4a9172892aab8bc5b272d49f675"
+  sha256 "4027690c6ab0110c706cb8e3e73cdab668419c1624c0c7628f969c6326e4bf53"
 
-  url "https://github.com/seapancakes1/sftp-finder/releases/download/v#{version}/Moor-#{version}.dmg",
+  url "https://github.com/seapancakes1/sftp-finder/releases/download/v#{version}/Moor.dmg",
       verified: "github.com/seapancakes1/sftp-finder/"
   name "Moor"
   desc "SFTP and FTP servers as folders in Finder"
@@ -14,7 +14,7 @@ cask "moor" do
   end
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: ">= :sequoia"
 
   app "Moor.app"
 
